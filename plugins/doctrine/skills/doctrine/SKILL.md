@@ -18,6 +18,8 @@ Paths are relative to this skill's directory (`skills/doctrine/`):
 - **Foundation (`../../foundation.md`):** Sustainable engineering over raw
   output, protected negative space and slack, lossy governance by design, and
   the offered-not-imposed stance.
+- **Systemic Trust (`../../systemic-trust.md`):** Earning safe, useful
+  unsupervised delegation under your identity.
 - **Human Intent (`../../human-intent.md`):** Intent as a first-class
   primitive — what intent is, how it changes, accountability, recording
   boundaries, intent vs. plans, and system vs. delegation intent.

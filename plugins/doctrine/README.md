@@ -9,6 +9,9 @@ intent web.
 
 - [Foundation (`foundation.md`)](foundation.md) — sustainable engineering,
   negative space and slack, and the doctrine's core posture.
+- [Systemic Trust (`systemic-trust.md`)](systemic-trust.md) — earning safe,
+  useful unsupervised delegation through alignment loops, layered defense,
+  fail-closed deterministic guardrails, and principal-owned policy.
 - [Human Intent (`human-intent.md`)](human-intent.md) — human intent as a
   first-class primitive, amendments, accountability, and plans vs. delegation.
 - [Problem Shapes (`problem-shapes.md`)](problem-shapes.md) — recurring
