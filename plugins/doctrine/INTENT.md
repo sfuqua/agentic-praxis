@@ -5,16 +5,16 @@ last_reviewed: 2026-12-12
 last_updated: 2026-12-13T09:47:45Z
 last_updated_by_session: 3b60567a-2e7b-43cf-949e-17a277282112
 description: >-
-  Steven's cross-project, publishable engineering doctrine.
+  Cross-project, publishable agentic engineering doctrine.
 ---
 
 # Doctrine Folder Intent
 
 ## Governing text
 
-This folder holds Steven's cross-project engineering doctrine (**Agentic
-Praxis**): the codified craft principles and problem shapes he brings to any
-agentic software project, anchored by [Agentic Praxis](README.md),
+This folder holds the **Agentic Praxis** cross-project engineering doctrine:
+the codified craft principles and problem shapes brought to any agentic
+software project, anchored by [Agentic Praxis](README.md),
 [Human Intent](human-intent.md), and [Problem Shapes](problem-shapes.md).
 Everything here is written to travel and publish on its own, grounded in
 verifiable external sources, independent of any single harness or reference

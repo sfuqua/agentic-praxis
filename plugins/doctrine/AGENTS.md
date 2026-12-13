@@ -10,8 +10,8 @@ theory versus theory-in-use is preferred to an unattributed restatement of the
 same idea.
 
 - **Bring citations to the author first.** Prefer grounding in literature
-  Steven has already read or is familiar with; propose candidate citations to
-  him before adding them rather than introducing unfamiliar sources unilaterally.
+  the author has already read or is familiar with; propose candidate citations
+  before adding them rather than introducing unfamiliar sources unilaterally.
 - **Cite with intellectual honesty.** Note known criticisms or limits where
   they bear on an argument, and do not present disputed or reconsidered sources
   as endorsed.

@@ -6,7 +6,7 @@ last_updated: 2026-12-13T10:05:19Z
 last_updated_by_session: 3b60567a-2e7b-43cf-949e-17a277282112
 description: >-
   Repository-level intent lighthouse for sfuqua/agentic-praxis: canonical public
-  home for Steven's agentic engineering doctrine and environment-agnostic
+  home for the Agentic Praxis engineering doctrine and environment-agnostic
   practice plugins.
 ---
 
@@ -14,8 +14,8 @@ description: >-
 
 ## Governing text
 
-`agentic-praxis` is the canonical public home for Steven Fuqua's cross-project
-agentic engineering doctrine and environment-agnostic practice plugins,
+`agentic-praxis` is the canonical public home for the Agentic Praxis
+cross-project engineering doctrine and environment-agnostic practice plugins,
 distributed through the `praxis` dual-host marketplace (GitHub Copilot CLI and
 Claude Code).
 

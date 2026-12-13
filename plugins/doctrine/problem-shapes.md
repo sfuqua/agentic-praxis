@@ -5,8 +5,8 @@ last_reviewed: 2026-12-12
 last_updated: 2026-12-13T09:47:45Z
 last_updated_by_session: 3b60567a-2e7b-43cf-949e-17a277282112
 description: >-
-  Problems Steven recognizes in agentic projects and the tools he reaches for
-  when he meets them, with what each tool guards and what it can introduce.
+  Recurring problems recognized in agentic projects and the tools reached for
+  when meeting them, with what each tool guards and what it can introduce.
 ---
 
 # Problem Shapes
@@ -42,7 +42,7 @@ Examples might include: inconsistent or low quality documentation; failure to re
 - **A diagnosis first:** a general quality problem gets a general fix; only a sacrificed dimension earns an avatar.
 - **Deterministic gates:** lint rules, static analysis, and build tools, at the cost of longer builds and noisy failures that take additional passes and context to resolve when an agent hits them.
 - **An avatar in the room:** another agent that cares about almost nothing but that subsystem or dimension, present for every relevant change. It is a counterbalance placed tangibly on the board; a value that existed only in global instructions or prompts is a goal without a feedback loop.
-  - **It adjudicates, never executes:** it interprets my written intent for that dimension and represents me, so no goal of its own competes with the dimension it protects, unlike a working session reviewing through lenses. Its verdict is a forecast of my reaction — "I'm not confident Steven would be excited to review this yet" — that says where the trouble lies and whether it rests on written intent or on taste, even when it cannot say exactly what is wrong. An agent often realigns from that nudge alone; the avatar gives it before I have to.
+  - **It adjudicates, never executes:** it interprets my written intent for that dimension and represents me, so no goal of its own competes with the dimension it protects, unlike a working session reviewing through lenses. Its verdict is a forecast of my reaction — "I'm not confident you would be excited to review this yet" — that says where the trouble lies and whether it rests on written intent or on taste, even when it cannot say exactly what is wrong. An agent often realigns from that nudge alone; the avatar gives it before I have to.
   - **It learns from my verdicts:** fitted closely to one dimension's examples, it should know my taste there better than any generalist; each time I overrule it or catch what it passed is a lesson for its definition, and if it stops earning its place, I remove the channel.
   - **Its definition is governed intent:** written for me as much as for the agent, it names its scope and leaves sticky notes — links to the intent it upholds, the issues, battle scars, and examples — so that rereading it rebuilds my theory of the dimension. Its bar is fitted to the goal, not the current state: in an unsatisfactory system it holds and ratchets the bar, through a rework it grounds each phase in the goal, and notes that served a transition are pruned when it ends.
   - **A lighter generalist:** guidance on that dimension drops to one line naming that it has an avatar, instead of being restated thirty ways in one reviewer.
@@ -107,7 +107,7 @@ including whether it binds; each implementation decides.
 
 **What changes and what remains unchanged:** Adds two tools (`Localized INTENT.md synthesis` and `Explicit endorsement seams in unclear-hygiene surfaces`) to *"Agentic prose and endorsed intent blur together"* and adds a third problem shape, *"Downstream work collides with mirage requirements and assumed authority."* Existing problem shapes, tools, risk lines, and `human-intent.md` remain unchanged.
 
-**Consequences:** Accepting makes the portable `INTENT.md` trial, unclear-hygiene attribution seam, and firm-ground intent-specialist pattern part of Steven's cross-project doctrine, giving reference implementations a grounded upstream anchor. Rejecting leaves localized intent and mirage-requirement auditing as unanchored local experiments.
+**Consequences:** Accepting makes the portable `INTENT.md` trial, unclear-hygiene attribution seam, and firm-ground intent-specialist pattern part of this cross-project doctrine, giving reference implementations a grounded upstream anchor. Rejecting leaves localized intent and mirage-requirement auditing as unanchored local experiments.
 
 **Evidence:** Operator design dialogue and bound session intent in session `704fa93d-4664-41d9-9f94-fb5412887a19` (2026-12-12). Endorsed as an exact change record and diff in the same session.
 

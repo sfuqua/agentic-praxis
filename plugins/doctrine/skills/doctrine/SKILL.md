@@ -1,11 +1,8 @@
 ---
 name: doctrine
 description: >-
-  Ground in Agentic Praxis — Steven Fuqua's cross-project agentic engineering
-  doctrine (human intent as a first-class primitive, protected negative space,
-  and recurring problem shapes). Invoke when reasoning about intent records,
-  amendments, slack/negative space, avatars, mirage requirements, or adopting
-  agentic engineering practices.
+  Cross-reference Agentic Praxis — high-level suggested practices, philosophy,
+  and recurring problem shapes for agentic engineering.
 ---
 
 # Agentic Praxis Doctrine
