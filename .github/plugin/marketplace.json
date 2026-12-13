@@ -1,0 +1,16 @@
+{
+  "name": "praxis",
+  "owner": {
+    "name": "sfuqua"
+  },
+  "metadata": {
+    "description": "Agentic Praxis — cross-project agentic engineering doctrine and environment-agnostic practice plugins for GitHub Copilot CLI"
+  },
+  "plugins": [
+    {
+      "name": "doctrine",
+      "description": "Agentic Praxis engineering doctrine — human intent as a first-class primitive, protected negative space, and recurring problem shapes (pure markdown)",
+      "source": "plugins/doctrine"
+    }
+  ]
+}

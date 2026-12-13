@@ -1,0 +1,11 @@
+{
+  "name": "doctrine",
+  "description": "Agentic Praxis engineering doctrine — human intent as a first-class primitive, protected negative space, and recurring problem shapes (pure markdown)",
+  "version": "0.1.0",
+  "author": {
+    "name": "sfuqua"
+  },
+  "repository": "https://github.com/sfuqua/agentic-praxis",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "skills": "skills/"
+}
