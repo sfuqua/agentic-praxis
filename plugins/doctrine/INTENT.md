@@ -1,9 +1,4 @@
 ---
-kind: governance-record
-status: ratified
-last_reviewed: 2026-12-12
-last_updated: 2026-12-13T09:47:45Z
-last_updated_by_session: 3b60567a-2e7b-43cf-949e-17a277282112
 description: >-
   Cross-project, publishable agentic engineering doctrine.
 ---
