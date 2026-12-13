@@ -9,7 +9,7 @@ description: >-
 
 This folder holds the **Agentic Praxis** cross-project engineering doctrine:
 the codified craft principles and problem shapes brought to any agentic
-software project, anchored by [Agentic Praxis](README.md),
+software project, anchored by [Agentic Praxis](foundation.md),
 [Human Intent](human-intent.md), and [Problem Shapes](problem-shapes.md).
 Everything here is written to travel and publish on its own, grounded in
 verifiable external sources, independent of any single harness or reference
@@ -22,7 +22,7 @@ is offered rather than imposed.
 
 ## Sources and decision context
 
-- [Agentic Praxis](README.md)
+- [Agentic Praxis](foundation.md)
 - [Human intent](human-intent.md)
 - [Problem shapes](problem-shapes.md)
 

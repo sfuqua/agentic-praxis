@@ -31,8 +31,7 @@ runtimes and SDKs, and external publishing surfaces to consumers.
 
 ## Sources and decision context
 
-- [Agentic Praxis doctrine](plugins/doctrine/README.md)
-- [Doctrine folder intent](plugins/doctrine/INTENT.md)
+- [Agentic Praxis doctrine](plugins/doctrine/)
 
 Originally drafted without formal ratification during standalone migration in
 session `3b60567a-2e7b-43cf-949e-17a277282112` (2026-12-13). Audited down to

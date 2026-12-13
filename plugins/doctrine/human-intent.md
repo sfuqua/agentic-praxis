@@ -61,7 +61,7 @@ Principal intent comes in two kinds. This document primarily describes *system i
 
 ## Sources and decision context
 
-- [Agentic Praxis](README.md): the foundation this principle belongs to.
+- [Agentic Praxis](foundation.md): the foundation this principle belongs to.
 
 Moved verbatim from the doctrine README into its own record before the
 doctrine's first merge, adding only the "What intent is" heading. The change

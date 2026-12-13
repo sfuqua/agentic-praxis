@@ -1,48 +1,49 @@
 # Agentic Praxis
 
-Cross-project doctrine and environment-agnostic plugins for agentic engineering
-by Steven Fuqua — informed by nine months of building and iterating on a
-personal agentic harness on top of the GitHub Copilot CLI (and eventually Claude
-Code).
+Cross-project engineering doctrine and portable practice plugins by Steven
+Fuqua — distilled from nine months of building and iterating on a personal
+agentic harness on top of the GitHub Copilot CLI and Claude Code.
 
-Read the doctrine as a field manual, adapt what fits your environment, or
-install `doctrine@praxis` so your agent harness can use it as grounding
-doctrine.
+Read the doctrine directly as a field manual, adapt what fits your environment,
+or install `doctrine@praxis` so your harness can pull the relevant records into
+sessions on demand.
 
 ## Doctrine
 
-The canonical doctrine lives inside `plugins/doctrine/` so the installable
-plugin ships the exact source of truth with no duplicate copies:
+The canonical doctrine lives in `plugins/doctrine/` so the installable plugin
+ships the exact source of truth:
 
-- [Foundation](plugins/doctrine/README.md) — sustainable engineering,
-  negative space and slack, and the posture for applying the doctrine.
-- [Human Intent](plugins/doctrine/human-intent.md) — human intent as a
-  first-class primitive: what it is, how it changes, accountability, recording,
-  plans, and system vs. delegation intent.
-- [Problem Shapes](plugins/doctrine/problem-shapes.md) — recurring
-  failure modes in agentic projects and the tools reached for when meeting them.
+- [Foundation (`foundation.md`)](plugins/doctrine/foundation.md) — sustainable
+  engineering and [dancing with the agentic system](https://donellameadows.org/archives/dancing-with-systems/),
+  along with observations over time on negative space and slack.
+- [Human Intent (`human-intent.md`)](plugins/doctrine/human-intent.md) — the
+  doctrine's first principle: what intent is, how it changes without laundering
+  drift, accountability for amendments, and how intent separates from plans and
+  per-session delegation.
+- [Problem Shapes (`problem-shapes.md`)](plugins/doctrine/problem-shapes.md) —
+  recurring failure modes in agentic projects (blurred intent vs. prose,
+  sacrificed quality dimensions, mirage requirements) and how I've been
+  approaching them.
 
-## Marketplace (`praxis`)
+## Installing `doctrine@praxis`
 
-This repository is a dual-host plugin marketplace for GitHub Copilot CLI and
-Claude Code.
-
-| Plugin | Status | What it ships |
-| --- | --- | --- |
-| `doctrine@praxis` | v0.1.0 (pure markdown) | Canonical doctrine corpus plus a progressive-disclosure grounding skill (`skills/doctrine/SKILL.md`). Zero executable code or hooks. |
-| `kaizen@praxis` | Planned | Continuous-improvement practices: environment-agnostic friction logging and retrospectives. |
-| `intent@praxis` | Planned | Portable `INTENT.md` discovery, intent capture, and auditing for unanchored requirements. |
-
-### Installing `doctrine@praxis`
-
-**GitHub Copilot CLI & Claude Code:**
+This repository is a dual-host plugin marketplace (`praxis`) for GitHub Copilot
+CLI and Claude Code:
 
 ```text
 /plugin marketplace add sfuqua/agentic-praxis
 /plugin install doctrine@praxis
 ```
 
+## What's next
+
+Right now this repository is an initial port of guidance from my personal
+harness, and I intend to build it up over time. Future topics of interest
+include continuous self-improvement (kaizen), portable tools for managing
+intent, and shell safety if I can figure out how to disentangle it from my own
+workflows.
+
 ## Licensing
 
-Dual-licensed: doctrine prose is **CC-BY-4.0**; plugins, skills, manifests, and
-code are **MIT**. See [LICENSE.md](LICENSE.md).
+Doctrine prose is licensed under **CC-BY-4.0**; plugins, skills, manifests, and
+code are licensed under **MIT**. See [LICENSE.md](LICENSE.md).

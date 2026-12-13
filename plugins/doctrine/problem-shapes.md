@@ -66,7 +66,7 @@ Trade-offs between avatars are deliberately left open and evaluated with each ne
 
 ## Sources and decision context
 
-- [Agentic Praxis](README.md): the foundation this catalog belongs to.
+- [Agentic Praxis](foundation.md): the foundation this catalog belongs to.
 - [Human intent](human-intent.md): the principle this entry's tools serve.
 
 Each entry names a problem as observed, not the principle reached in response,

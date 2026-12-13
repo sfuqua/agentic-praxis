@@ -15,7 +15,7 @@ question rather than loading the entire corpus up front.
 
 Paths are relative to this skill's directory (`skills/doctrine/`):
 
-- **Foundation (`../../README.md`):** Sustainable engineering over raw
+- **Foundation (`../../foundation.md`):** Sustainable engineering over raw
   output, protected negative space and slack, lossy governance by design, and
   the offered-not-imposed stance.
 - **Human Intent (`../../human-intent.md`):** Intent as a first-class
