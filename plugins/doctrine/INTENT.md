@@ -11,7 +11,8 @@ This folder holds the **Agentic Praxis** cross-project engineering doctrine:
 the codified craft principles and problem shapes brought to any agentic
 software project, anchored by [Agentic Praxis](foundation.md),
 [Human Intent](human-intent.md), [Operational Safety](operational-safety.md),
-and [Problem Shapes](problem-shapes.md).
+[Problem Shapes](problem-shapes.md), and
+[System Capabilities](system-capabilities.md).
 Everything here is written to travel and publish on its own, grounded in
 verifiable external sources, independent of any single harness or reference
 implementation.
@@ -33,6 +34,7 @@ and scrutinizes, and change-record prose is held to a looser bar.
 - [Human intent](human-intent.md)
 - [Operational safety](operational-safety.md)
 - [Problem shapes](problem-shapes.md)
+- [System capabilities](system-capabilities.md)
 
 Created as a discovery lighthouse for future intent-collection tooling in
 session `f7ba3be2-ca79-4379-9ce7-65669ffe6fea` (2026-12-12). Endorsed in the
