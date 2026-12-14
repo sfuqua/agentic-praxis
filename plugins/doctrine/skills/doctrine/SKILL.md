@@ -36,3 +36,8 @@ Paths are relative to this skill's directory (`skills/doctrine/`):
 - **Problem Shapes (`../../problem-shapes.md`):** Recurring failure
   modes (intent/prose blur, sacrificed quality dimensions, mirage requirements)
   and the tools reached for when meeting them.
+- **System Capabilities (`../../system-capabilities.md`):** What adopting
+  this doctrine means at the system level — the capabilities an adopting
+  environment is expected to answer (intent & DRIs, upstream decision
+  accountability, friction/local observability/point & system kaizen, safety &
+  permissions) and the personal workflow choices left in negative space.
