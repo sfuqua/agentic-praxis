@@ -16,6 +16,9 @@ intent web.
   fail-closed deterministic guardrails, facts vs. policy, and earned autonomy.
 - [Problem Shapes (`problem-shapes.md`)](problem-shapes.md) — recurring
   failure modes in agentic projects and the tools reached for when meeting them.
+- [System Capabilities (`system-capabilities.md`)](system-capabilities.md) —
+  the capabilities a Praxis-aligned environment is expected to answer, and the
+  personal workflow choices left in negative space.
 - [Doctrine skill (`skills/doctrine/SKILL.md`)](skills/doctrine/SKILL.md) —
   entry point that lets an agent harness load individual records on demand.
 - [Folder intent (`INTENT.md`)](INTENT.md) — why this folder exists and what

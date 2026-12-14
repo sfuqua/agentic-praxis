@@ -42,3 +42,5 @@ same session. Decoupled from Technē-relative paths and framing for standalone
 custody in session `3b60567a-2e7b-43cf-949e-17a277282112` (2026-12-13).
 Change-record status clarified in session
 `b599a8d1-87e5-470f-9789-2df41a3603cd` (2026-12-13).
+Added `System Capabilities` anchor in session
+`e87a008e-76ce-44b6-a85b-9f845ed0823f` (2026-12-14).

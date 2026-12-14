@@ -28,6 +28,10 @@ ships the exact source of truth:
   recurring failure modes in agentic projects (blurred intent vs. prose,
   sacrificed quality dimensions, mirage requirements) and how I've been
   approaching them.
+- [System Capabilities (`system-capabilities.md`)](plugins/doctrine/system-capabilities.md) —
+  what adopting this repo's philosophy means at a system level for a project or
+  an organization: the capabilities an adopting environment is expected to
+  answer, and the personal workflow choices left in negative space.
 
 ## Authorship and ratification
 
@@ -40,6 +44,12 @@ notes and stand behind it completely.
 
 ## Installing `doctrine@praxis`
 
+`doctrine@praxis` is pure markdown — no hooks or applied policy — so it can be
+adopted alongside any existing governance or enforcement stack. It exists as a
+plugin purely so the docs become discoverable by agents when installed.
+
+### Personal / global install (marketplace)
+
 This repository is a dual-host plugin marketplace (`praxis`) for GitHub Copilot
 CLI and Claude Code:
 
@@ -47,6 +57,30 @@ CLI and Claude Code:
 /plugin marketplace add sfuqua/agentic-praxis
 /plugin install doctrine@praxis
 ```
+
+### Repository-level hosting (pinned submodule + `--plugin-dir`)
+
+When a repository itself intends to align with Agentic Praxis, you can mount
+this repository as a git submodule (for example at `praxis/`) and load
+`praxis/plugins/doctrine` live via `--plugin-dir` in your session launcher —
+the pattern I am using in my personal projects:
+
+```text
+copilot --plugin-dir ./praxis/plugins/doctrine
+claude --plugin-dir ./praxis/plugins/doctrine
+```
+
+Why pin at the repository level:
+
+- **Explicit revision control:** the repository pins the exact doctrine revision
+  it was aligned against, so upstream amendments do not silently move the
+  goalposts between sessions.
+- **No routine context bloat:** keep root `AGENTS.md` pointed at the
+  repository's own canonical intent home, anchor that intent framework's
+  meta-record in `praxis/plugins/doctrine/`, and let `--plugin-dir` keep the
+  `doctrine` skill ambiently available on demand.
+- **Bring your own enforcement:** the repository adopts the doctrine fence
+  without pulling in runtime hooks or colliding with its own tooling.
 
 ## What's next
 
