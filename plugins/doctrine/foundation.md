@@ -2,8 +2,8 @@
 kind: governance-record
 status: ratified
 last_reviewed: 2026-12-13
-last_updated: 2026-12-13T23:17:52Z
-last_updated_by_session: e9631119-e46d-4ee3-8a0e-2eb4c457f954
+last_updated: 2026-12-14T00:53:12Z
+last_updated_by_session: 5e5bd9f7-d909-41ec-bf5b-a8b304301547
 description: >-
   Cross-project agentic engineering doctrine: the techne distilled from lived
   metis; sustainable engineering, protected negative space, and human intent as
@@ -18,7 +18,9 @@ Agentic Praxis is a cross-project engineering doctrine: the practices its author
 
 The doctrine serves sustainable engineering and holistic system design, as a counterweight to industry pressure that rewards output such as lines of code or pull-request counts. It protects negative space and slack in the systems it governs. By design, it is lossy: it draws a permeable fence, leaves room for judgment, and names that room where it can rather than attempting to specify everything.
 
-Slack and negative space are part of the craft: judgment shows in what a system leaves out as much as in what it includes, and in the room it keeps for intent not yet known ([Fuqua, "The negative space of good code," 2026](https://medium.com/@sanssariph/the-negative-space-of-good-code-20371b97f28e)). Holding that ambiguity and designing it into a system remains, for now, a human act. In the author's experience across models from several labs, an LLM can entertain ambiguity and discuss it, but once it moves from discussion to action the canvas must be completely filled: an open question reads as unfinished work, and a deliberate omission reads as a gap. The doctrine holds this as an axiom of lived experience, kept until practice shows otherwise, and designs around it rather than hoping it away.
+Slack and negative space are part of the craft: judgment shows in what a system leaves out as much as in what it includes, and in the room it keeps for intent not yet known. Holding that ambiguity and designing it into a system remains, for now, a human act. In the author's experience across models from several labs, an LLM can entertain ambiguity and discuss it, but once it moves from discussion to action the canvas must be completely filled: an open question reads as unfinished work, and a deliberate omission reads as a gap. The doctrine holds this as an axiom of lived experience, kept until practice shows otherwise, and designs around it rather than hoping it away.
+
+*Related reading (outside the doctrine): the author goes deeper on this philosophy in ["The negative space of good code"](https://medium.com/@sanssariph/the-negative-space-of-good-code-20371b97f28e) — written the old-fashioned way (organic, artisanal, zero agentic prose), if that's appealing.*
 
 In any collaborative or adopting environment, the doctrine is offered, not imposed. First understand the local environment and agree on the problem; then offer a tool from experience — "I've had success with this pattern for this problem; are you open to it, or is there another way?" — and stay open to a different solution.
 
