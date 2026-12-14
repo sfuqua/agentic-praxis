@@ -11,6 +11,11 @@ description: >-
 
 # Problem Shapes
 
+> *Note on voice:* Unlike the third-person principle records, this catalog is
+> written in the first person by design — it records lived practitioner craft
+> (*metis*) as the author encounters recurring problems and chooses tools to
+> meet them.
+
 ## Governing text
 
 ### Agentic prose and endorsed intent blur together
@@ -19,7 +24,7 @@ description: >-
 
 **I reach for:**
 
-- **Enforced review on governing prose** through harness hooks such as `preToolUse` and `permissionRequest`. Any script that would modify governing intent is statically classified, deterministically blocked, or caught by adversarial review gates, and sandbox policies covering governing documents are worth considering. *[the line]*
+- **Enforced review on governing prose** through harness hooks such as `preToolUse` and `permissionRequest`. Any script that would modify governing intent is statically classified, deterministically blocked, or caught by adversarial review gates, and sandbox policies covering governing documents are worth considering (see [operational safety](operational-safety.md)). *[the line]*
 - **A hard cap on standard amendments of four paragraphs,** so I can hold the theory and must read in full. Verbatim relocation is the usual exception. *[attention]*
 - **Building a system piecemeal,** through amendments, even rapid-fire ones, rather than producing a whole document at once. *[attention]*
 - **Instruction files that make intent explicit:** intent is always described as such, and anything not designated as intent is not intent. *[the line]*
@@ -67,7 +72,7 @@ Trade-offs between avatars are deliberately left open and evaluated with each ne
 ## Sources and decision context
 
 - [Agentic Praxis](foundation.md): the foundation this catalog belongs to.
-- [Human intent](human-intent.md): the principle this entry's tools serve.
+- [Human intent](human-intent.md) and [Operational safety](operational-safety.md): the principles these entries' tools serve.
 
 Each entry names a problem as observed, not the principle reached in response,
 so the catalog does not answer a problem by pointing back at the doctrine.

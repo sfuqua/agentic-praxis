@@ -20,10 +20,23 @@ ships the exact source of truth:
   doctrine's first principle: what intent is, how it changes without laundering
   drift, accountability for amendments, and how intent separates from plans and
   per-session delegation.
+- [Operational Safety (`operational-safety.md`)](plugins/doctrine/operational-safety.md) —
+  safe unsupervised execution under the principal's identity: layered defense
+  with sandboxing as a backstop, fail-closed deterministic guardrails, facts
+  vs. policy, gate sovereignty, and earned autonomy.
 - [Problem Shapes (`problem-shapes.md`)](plugins/doctrine/problem-shapes.md) —
   recurring failure modes in agentic projects (blurred intent vs. prose,
   sacrificed quality dimensions, mirage requirements) and how I've been
   approaching them.
+
+## Authorship and ratification
+
+The doctrine prose here is often — though not always — agentically drafted
+into raw material from elenctic interviews, then sculpted to my taste until it
+is in my voice and ready for my endorsement. I do not ship governing intent
+without carefully reading every word, supplying my own verbatims and inline
+edits, and stamping it as ratified or endorsed only when I have no further
+notes and stand behind it completely.
 
 ## Installing `doctrine@praxis`
 
@@ -39,9 +52,8 @@ CLI and Claude Code:
 
 Right now this repository is an initial port of guidance from my personal
 harness, and I intend to build it up over time. Future topics of interest
-include continuous self-improvement (kaizen), portable tools for managing
-intent, and shell safety if I can figure out how to disentangle it from my own
-workflows.
+include continuous self-improvement (kaizen) and portable tools for managing
+intent.
 
 ## Licensing
 
