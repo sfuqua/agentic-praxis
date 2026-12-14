@@ -16,13 +16,15 @@ question rather than loading the entire corpus up front.
 Paths are relative to this skill's directory (`skills/doctrine/`):
 
 - **Foundation (`../../foundation.md`):** Sustainable engineering over raw
-  output, protected negative space and slack, lossy governance by design, and
+  output, protected negative space and slack, the Systemic Trust framing, and
   the offered-not-imposed stance.
-- **Systemic Trust (`../../systemic-trust.md`):** Earning safe, useful
-  unsupervised delegation under your identity.
 - **Human Intent (`../../human-intent.md`):** Intent as a first-class
   primitive — what intent is, how it changes, accountability, recording
   boundaries, intent vs. plans, and system vs. delegation intent.
+- **Operational Safety (`../../operational-safety.md`):** Safe unsupervised
+  execution under the principal's identity — `shell` guardrails, sandboxing as
+  a backstop, fail-closed policy, facts vs. policy, gate sovereignty, and
+  earned autonomy.
 - **Problem Shapes (`../../problem-shapes.md`):** Recurring failure
   modes (intent/prose blur, sacrificed quality dimensions, mirage requirements)
   and the tools reached for when meeting them.

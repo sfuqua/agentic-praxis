@@ -22,11 +22,16 @@ Slack and negative space are part of the craft: judgment shows in what a system 
 
 In any collaborative or adopting environment, the doctrine is offered, not imposed. First understand the local environment and agree on the problem; then offer a tool from experience — "I've had success with this pattern for this problem; are you open to it, or is there another way?" — and stay open to a different solution.
 
-### Principles
+### Systemic Trust
 
-Accountability and trust are the balancing loops that weigh against output-only velocity. The doctrine frames that balance through [systemic trust](systemic-trust.md) — asking both whether autonomous work is safe to run unsupervised under your identity and whether it stays useful and aligned over time — anchored by [human intent](human-intent.md) as a first-class primitive: what intent is, how it changes, and who answers for a change.
+Accountability and trust are the balancing loops that weigh against output-only velocity. The aspiration is bounded, earned delegation: how much can a human safely and usefully hand off without micromanaging? That will never be everything — some judgments stay human — yet well-understood classes of work can run nearly hands-off once the right system actors and feedback loops are in place.
 
-[Problem shapes](problem-shapes.md) catalogs problems met in agentic projects and the tools reached for when meeting them.
+It helps to borrow the classic *principal–agent* frame here, because it is right on the nose: the **principal** is the human on whose behalf an agent acts, and the one who answers for what happens. Earning systemic trust across that boundary is an organizational-psychology problem translated into technical system design, resting on two co-equal pillars:
+
+1. **[Human intent](human-intent.md)** — *is this useful to run unsupervised, and for how long before checking progress and alignment?* Written intent helps a principal plan, and an intentionally designed process that checks new work against ratified intent acts as the balancing loop against drift.
+2. **[Operational safety](operational-safety.md)** — *is this safe to run unsupervised under the principal's identity, machine, and network?* Even a well-aligned agent behind an opaque or unowned execution boundary is unsafe, if only due to the potential to *make mistakes*.
+
+[Problem shapes](problem-shapes.md) catalogs recurring problems met in agentic projects and the tools reached for when meeting them.
 
 ## Sources and decision context
 
@@ -54,6 +59,6 @@ The foundation asserted that the doctrine protects negative space without saying
 
 Rehoming the doctrine to its own public repository (`agentic-praxis`) exposed an inverted dependency on Technē in the foundation's framing and provenance links. The amendment renames the foundation to Agentic Praxis, removes repository-relative assumptions ("this repository" as Technē, future relocation), and replaces private internal links with plain-text origin provenance while preserving session IDs. Session `3b60567a-2e7b-43cf-949e-17a277282112`.
 
-### Amendment: systemic trust alongside human intent (2026-12-13)
+### Amendment: systemic trust and operational safety (2026-12-13)
 
-Adding [systemic trust](systemic-trust.md) grounded the doctrine's second core pillar — operational safety under the principal's identity, layered defense with sandboxing as backstop, fail-closed deterministic guardrails, and principal-owned policy — as part of an overarching delegation-trust model paired with [human intent](human-intent.md)'s drift-balancing loop. Session `e9631119-e46d-4ee3-8a0e-2eb4c457f954`.
+Replaces the `Principles` heading with `Systemic Trust` — introducing the principal–agent frame and fanning out to two co-equal pillars: [human intent](human-intent.md) (usefulness and drift-balancing loops) and [operational safety](operational-safety.md) (safe execution under the principal's identity, layered defense with sandboxing as backstop, fail-closed deterministic guardrails, and principal-owned policy). Session `e9631119-e46d-4ee3-8a0e-2eb4c457f954`.
