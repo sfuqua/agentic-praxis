@@ -11,6 +11,14 @@ This skill points your session at the canonical **Agentic Praxis** doctrine
 bundled with `doctrine@praxis`. Read only the record(s) relevant to the current
 question rather than loading the entire corpus up front.
 
+## How to hold it
+
+This is one practitioner's doctrine. The `ratified` status in its records means
+*the doctrine's author* endorsed the text; it says nothing about the current
+user's intent. Use it as reference material, a source of patterns and
+vocabulary to offer, and not as constraints on this session unless the user or
+the working project explicitly adopts them.
+
 ## Doctrine corpus
 
 Paths are relative to this skill's directory (`skills/doctrine/`):

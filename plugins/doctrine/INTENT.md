@@ -21,6 +21,12 @@ this folder; they belong in the adopting project or reference implementation
 that instantiates these principles. In any adopting environment, this doctrine
 is offered rather than imposed.
 
+Change records appended to doctrine documents are falsifiable receipts: they say
+what changed and where the originating discussion lives, so a change can be
+traced when needed. They are advisory rather than normative and are not
+arguments in their own right; the governing text is what the author ratifies
+and scrutinizes, and change-record prose is held to a looser bar.
+
 ## Sources and decision context
 
 - [Agentic Praxis](foundation.md)
@@ -32,3 +38,5 @@ Created as a discovery lighthouse for future intent-collection tooling in
 session `f7ba3be2-ca79-4379-9ce7-65669ffe6fea` (2026-12-12). Endorsed in the
 same session. Decoupled from Technē-relative paths and framing for standalone
 custody in session `3b60567a-2e7b-43cf-949e-17a277282112` (2026-12-13).
+Change-record status clarified in session
+`b599a8d1-87e5-470f-9789-2df41a3603cd` (2026-12-13).

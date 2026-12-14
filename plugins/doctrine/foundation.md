@@ -2,19 +2,19 @@
 kind: governance-record
 status: ratified
 last_reviewed: 2026-12-13
-last_updated: 2026-12-14T00:53:12Z
-last_updated_by_session: 5e5bd9f7-d909-41ec-bf5b-a8b304301547
+last_updated: 2026-12-14T04:25:54Z
+last_updated_by_session: b599a8d1-87e5-470f-9789-2df41a3603cd
 description: >-
-  Cross-project agentic engineering doctrine: the techne distilled from lived
-  metis; sustainable engineering, protected negative space, and human intent as
-  a first-class primitive.
+  Cross-project agentic engineering doctrine distilled from lived practice:
+  sustainable engineering, protected negative space, and human intent as a
+  first-class primitive.
 ---
 
 # Agentic Praxis
 
 ## Governing text
 
-Agentic Praxis is a cross-project engineering doctrine: the practices its author brings to any agentic software project, distilled from lived experience into prose. It is the *techne* — the codified craft knowledge — distilled from *metis*: the accumulated experiments, false starts, and settled habits that show the doctrine was earned. It represents AI-assisted development as the author understands, models, and teaches it, not a claim to be an exemplar or the best way. The doctrine evolves with their growth and should be revisited when it no longer reflects how they work.
+Agentic Praxis is a cross-project engineering doctrine: the practices its author brings to any agentic software project, distilled from lived experience into prose. It is *techne*, craft knowledge in the ancient Greek sense, distilled from *metis*, the practical, experience-bound knowledge that James C. Scott sets against it (*Seeing Like a State*, 1998): the accumulated experiments, false starts, and settled habits that show the doctrine was earned. It represents AI-assisted development as the author understands, models, and teaches it, not a claim to be an exemplar or the best way. The doctrine evolves with their growth and should be revisited when it no longer reflects how they work.
 
 The doctrine serves sustainable engineering and holistic system design, as a counterweight to industry pressure that rewards output such as lines of code or pull-request counts. It protects negative space and slack in the systems it governs. By design, it is lossy: it draws a permeable fence, leaves room for judgment, and names that room where it can rather than attempting to specify everything.
 
@@ -64,3 +64,7 @@ Rehoming the doctrine to its own public repository (`agentic-praxis`) exposed an
 ### Amendment: systemic trust and operational safety (2026-12-13)
 
 Replaces the `Principles` heading with `Systemic Trust` — introducing the principal–agent frame and fanning out to two co-equal pillars: [human intent](human-intent.md) (usefulness and drift-balancing loops) and [operational safety](operational-safety.md) (safe execution under the principal's identity, layered defense with sandboxing as backstop, fail-closed deterministic guardrails, and principal-owned policy). Session `e9631119-e46d-4ee3-8a0e-2eb4c457f954`.
+
+### Amendment: anchoring techne and metis (2026-12-13)
+
+On re-reading, the operator found that the foundation and its frontmatter introduced *techne* and *metis* unanchored, which read as pretentious. They are a useful touchstone, not vocabulary the operator adopts outside of project codenames: *metis* is anchored deliberately in Scott, its only real prior art, and *techne* in the ancient Greek sense, as a touchstone rather than a citation. The amendment rewrites the sentence that introduces both terms and removes them from the frontmatter description; all other text is unchanged. Source: operator turns in session `b599a8d1-87e5-470f-9789-2df41a3603cd`. Endorsed as an exact change record and diff in the same session.

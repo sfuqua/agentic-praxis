@@ -2,8 +2,8 @@
 kind: governance-record
 status: ratified
 last_reviewed: 2026-12-12
-last_updated: 2026-12-13T09:47:45Z
-last_updated_by_session: 3b60567a-2e7b-43cf-949e-17a277282112
+last_updated: 2026-12-14T04:25:54Z
+last_updated_by_session: b599a8d1-87e5-470f-9789-2df41a3603cd
 description: >-
   Recurring problems recognized in agentic projects and the tools reached for
   when meeting them, with what each tool guards and what it can introduce.
@@ -13,8 +13,9 @@ description: >-
 
 > *Note on voice:* Unlike the third-person principle records, this catalog is
 > written in the first person by design — it records lived practitioner craft
-> (*metis*) as the author encounters recurring problems and chooses tools to
-> meet them.
+> as the author encounters recurring problems and chooses tools to meet them:
+> the *metis* the [foundation](foundation.md) describes the doctrine as
+> distilled from.
 
 ## Governing text
 
