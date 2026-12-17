@@ -1,8 +1,8 @@
 ---
 kind: governance-record
 status: ratified
-last_reviewed: 2026-12-08
-last_updated: 2026-12-17T03:07:05Z
+last_reviewed: 2026-12-16
+last_updated: 2026-12-17T04:55:24Z
 last_updated_by_session: ec160fc2-f635-4e10-a97a-51ae8931aecb
 description: >-
   The doctrine's first principle: human intent as a first-class primitive in an
@@ -39,7 +39,7 @@ These are illustrative failure modes, not an exhaustive checklist:
 
 ### Changing intent
 
-Drift between intent and practice is a given — Argyris and Schön's gap between espoused theory and theory-in-use (*Theory in Practice*, 1974) — and the system accounts for it in its feedback loops rather than assuming it away. An intent subsystem introduces two risks of its own: the body of intent can become internally incoherent or self-contradictory, and — because codification is inherently lossy and begins aging immediately — it can silently diverge from the system it governs. Slack in its constraints and periodic coherence checks (surfacing drift and recommending remediation) mitigate both. Every change to intent is therefore an event that triggers a coherence check: intent may change often, but each change is high-scrutiny and is not complete until its consequences have been carried back into the system.
+Drift between intent and practice is a given — Argyris and Schön's gap between espoused theory and theory-in-use — and the system accounts for it in its feedback loops rather than assuming it away. An intent subsystem introduces two risks of its own: the body of intent can become internally incoherent or self-contradictory, and — because codification is inherently lossy and begins aging immediately — it can silently diverge from the system it governs. Slack in its constraints and periodic coherence checks (surfacing drift and recommending remediation) mitigate both. Every change to intent is therefore an event that triggers a coherence check: intent may change often, but each change is high-scrutiny and is not complete until its consequences have been carried back into the system.
 
 A change to written intent can come before or after the system it governs:
 
@@ -64,7 +64,7 @@ Each agreement has one canonical home, preferably the project's or team's establ
 
 ### Intent and plans
 
-Work moves from idea to intent to plan to implementation, and the implementation is the ultimate de facto specification. Each step colors in detail the previous one left open, by necessity, since no intent is complete. Plans may contain intent but are not intent: they are someone's working answer to it, drawn in pencil. As reimplementation becomes cheaper, what ultimately matters is the intent — so plans are treated as inherently disposable, because *they are not intent*. That does not mean a plan cannot be high-value or semi-durable, but if part of it is intended to govern over time, that part should be extracted and reframed as intent. The gap between intent and plan is the slack that enables an autonomous agent (and its delegates) to identify gaps or defects, improvise solutions within its authority, and judge success without overfitting to a rigid checklist. This ultimately enables *satisficing* — choosing a solution that satisfies established bounds without hyper-optimizing — within a system of bounded rationality (Simon, "A Behavioral Model of Rational Choice," 1955). Intent serves as both the floor — the minimum bar for acceptance — and the trellis or scaffold for unforeseen improvements to emerge in a plan. The intent *enables* reworking the plan, or is revised by issues raised while working through it. A requirement in a plan or spec is debatable within the intent it serves; approval of a requirement carries an implicit "as long as it serves canonical intent" if no other qualification is provided.
+Work moves from idea to intent to plan to implementation, and the implementation is the ultimate de facto specification. Each step colors in detail the previous one left open, by necessity, since no intent is complete. Plans may contain intent but are not intent: they are someone's working answer to it, drawn in pencil. As reimplementation becomes cheaper, what ultimately matters is the intent — so plans are treated as inherently disposable, because *they are not intent*. That does not mean a plan cannot be high-value or semi-durable, but if part of it is intended to govern over time, that part should be extracted and reframed as intent. The gap between intent and plan is the slack that enables an autonomous agent (and its delegates) to identify gaps or defects, improvise solutions within its authority, and judge success without overfitting to a rigid checklist. This ultimately enables *satisficing* — choosing a solution that satisfies established bounds without hyper-optimizing — within a system of bounded rationality. Intent serves as both the floor — the minimum bar for acceptance — and the trellis or scaffold for unforeseen improvements to emerge in a plan. The intent *enables* reworking the plan, or is revised by issues raised while working through it. A requirement in a plan or spec is debatable within the intent it serves; approval of a requirement carries an implicit "as long as it serves canonical intent" if no other qualification is provided.
 
 Principal intent is always designated as such and, where feasible, qualified by its reasons and by the weight of the endorsement behind it. Governing records receive the most ceremony, but a snippet ratified for one unit of work can anchor a plan or issue from inside the fence. In a UX spec, we might include the principal's verbatim: "I like purple here, more than blue, but what I really care about is a cooler palette; let's see mockups." That makes the agent-authored requirement "The button should be purple" both coherent and *revisable* under pressure. Only the principal's endorsement raises weight; anything not designated belongs to the plan, however carefully it was presented, and an agent may record that an artifact was presented to the principal, never that it was read, unless that endorsement is provided — and a record of endorsement must be *verifiable*.
 
@@ -74,32 +74,17 @@ Principal intent comes in two kinds. This document primarily describes *system i
 
 ## Sources and decision context
 
+### References
+
 - [Agentic Praxis](foundation.md): the foundation this principle belongs to.
+- Donella H. Meadows, *Thinking in Systems: A Primer* (Chelsea Green Publishing, 2008) — leverage points (paradigm, goals, system rules, structure vs. parameters), balancing loops, dancing with systems, and common failure modes or traps of systems.
+- James C. Scott, *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed* (Yale University Press, 1998) — cadastral maps, *metis*, and how overly rigid codified schemes can fall short of their goals when they override local practical knowledge.
+- Peter Naur, "Programming as Theory Building," *Microprocessing and Microprogramming* 15(5), 1985 — why a program's theory cannot be fully written down in code or documentation.
+- Chris Argyris & Donald A. Schön (influence) — the recurring distinction across Argyris's organizational-learning work between *espoused theory* and *theory-in-use*.
+- U.S. Army, *ADP 6-0: Mission Command: Command and Control of Army Forces* (2019) — commander's intent as precedent for ephemeral delegation intent.
 
-Moved verbatim from the doctrine README into its own record before the
-doctrine's first merge, adding only the "What intent is" heading. The change
-records below were written when this text was a section of the README.
+### Amendments
 
-### Amendment: human intent (2026-12-08)
-
-Immediately after endorsing the foundation, the operator identified human intent as the doctrine's first defensible principle, worth its own section, and worked through what intent is. The amendment moves the foundation's intent sentences into a new "Human intent" subsection, changing only "Its" to "The doctrine's", and adds three paragraphs: intent as a container described at the level of goals, rules, and structure rather than parameters; invariants as rare, paradigm-grounded exceptions; and loose coupling justified by the lossiness of codification. The foundation's first two paragraphs and the export stance are unchanged. Accepting it makes the principle referenceable and gives a working test for intent versus specification; rejecting it leaves "intent as a first-class primitive" undefined. How intent changes (directions, coherence checks, accountability, slack accounting, colocation) is a separate increment. Source: operator turns after H14 in session `389af9a9-3842-4595-afe8-046b3ba9a521`; the Scott quotation was supplied by the operator from the text. Endorsed as an exact change record and diff in the same session.
-
-### Amendment: changing intent (2026-12-08)
-
-Having defined intent, the operator worked through how it changes: drift as a given, the two risks an intent subsystem introduces, changes as events that trigger coherence checks, intent moving before or after its system, particular scrutiny for agent-proposed changes, and clarification independent of either. The amendment adds a "Changing intent" subsection after "Human intent"; all existing text is unchanged. Accepting it gives intent changes a defined lifecycle; rejecting it leaves amendment semantics to Technē's local convention, which the doctrine is meant to contain. Source: operator turns after H14 in session `389af9a9-3842-4595-afe8-046b3ba9a521`. Endorsed as an exact change record and diff in the same session.
-
-### Amendment: accountability for intent changes (2026-12-08)
-
-The operator set the minimum contents of an intent change, including slack accounting, and located accountability in ownership by the approving principal rather than in enforcement, because no mechanism can distinguish careful approval from careless. Review is made sustainable through small increments, formality scaled to zoom level, and sideband audit scaled to how far intent sits from its system. The amendment adds an "Accountability for intent changes" subsection after "Changing intent"; all existing text is unchanged. Rejecting it leaves intent changes without a stated owner or minimum record. Source and endorsement as above.
-
-### Amendment: recording intent (2026-12-08)
-
-The operator generalized four principles from Technē's ratified-intent system and record convention into the doctrine: the boundary between governing text and what explains it, endorsement as distinct from ordinary approval, a single canonical home, and exact-diff approval. The amendment adds a "Recording intent" subsection after "Accountability for intent changes"; all existing text is unchanged. Technē's mechanics (authoring template, blind synthesis, branch-local authority and merge adoption, path protection, grading) remain Technē's embodiment. Source: operator turns in session `389af9a9-3842-4595-afe8-046b3ba9a521`. Endorsed as an exact change record and diff in the same session.
-
-### Amendment: intent and plans (2026-12-08)
-
-The operator distinguished principal intent from the plans that fulfill it: plans may contain intent but are not intent, the separation is a form of slack, and principal intent is designated and qualified wherever it lives, with weight raised only by the principal's endorsement. The amendment adds an "Intent and plans" subsection after "Recording intent"; all existing text is unchanged. Rejecting it leaves endorsed requirements indistinguishable from intent, the failure that let a skimmed requirement be laundered into apparent intent. Source: operator turns in session `389af9a9-3842-4595-afe8-046b3ba9a521`. Endorsed as an exact change record and diff in the same session.
-
-### Amendment: system intent vs. delegation intent (2026-12-09)
-
-Recording a per-session binding of verbatim intent as a problem-shapes tool exposed a coherence gap: "What intent is" defines intent as timeless, while the intent a session binds is point-in-time. The operator resolved it by distinguishing system intent, durable statements of what should be true, from delegation intent, the principal's expectations of a delegate for one unit of work. The amendment adds a "System intent vs. delegation intent" subsection after "Intent and plans"; all existing text is unchanged. Rejecting it leaves the doctrine's definition excluding intent its own tools depend on. Source: operator turns in session `389af9a9-3842-4595-afe8-046b3ba9a521`. Endorsed as an exact change record and diff in the same session.
+- **Origin and initial sections (2026-12-08):** Moved verbatim from the doctrine README into its own record before first merge, establishing *What intent is*, *Changing intent*, *Accountability for intent changes*, *Recording intent*, and *Intent and plans* as exact endorsed text. Session `389af9a9-3842-4595-afe8-046b3ba9a521`.
+- **System intent vs. delegation intent (2026-12-09):** Distinguished durable *system intent* from ephemeral *delegation intent* to resolve the coherence gap exposed by per-session verbatim intent bindings. Session `389af9a9-3842-4595-afe8-046b3ba9a521`.
+- **Definition, anti-patterns, phrasings, and references (2026-12-16):** Opened *What intent is* with a concrete definition and non-normative anti-patterns, refined Meadows rules, invariants, agent-change scrutiny, plan disposability/satisficing, and delegation-intent phrasing, dropped unread inline citations, and structured `Sources and decision context` (`sfuqua/agentic-praxis#9`). Session `ec160fc2-f635-4e10-a97a-51ae8931aecb`.

@@ -1,8 +1,8 @@
 ---
 kind: governance-record
 status: ratified
-last_reviewed: 2026-12-14
-last_updated: 2026-12-17T02:32:54Z
+last_reviewed: 2026-12-16
+last_updated: 2026-12-17T04:55:24Z
 last_updated_by_session: ec160fc2-f635-4e10-a97a-51ae8931aecb
 description: >-
   Necessary interlocking capabilities for a healthy agentic environment —
@@ -137,13 +137,14 @@ builds software or decides what they are comfortable putting their name on:
 
 ## Sources and decision context
 
-- [Agentic Praxis](foundation.md): sustainable engineering, negative space, and
-  Systemic Trust.
-- [Human Intent](human-intent.md) and [Operational Safety](operational-safety.md):
-  the existing philosophical pillars anchoring capabilities 1 and 4.
-- [Problem Shapes](problem-shapes.md): practitioner tools addressing recurring
-  failure modes.
+### References
 
-Drafted from an elenctic design dialogue, sculpted with author redlines, and
-endorsed as exact text in session `e87a008e-76ce-44b6-a85b-9f845ed0823f`
-(2026-12-14).
+- [Agentic Praxis](foundation.md): sustainable engineering, negative space, and Systemic Trust.
+- [Human Intent](human-intent.md) and [Operational Safety](operational-safety.md): the existing philosophical pillars anchoring capabilities 1 and 4.
+- [Problem Shapes](problem-shapes.md): practitioner tools addressing recurring failure modes.
+- Donella H. Meadows, *Thinking in Systems: A Primer* (Chelsea Green Publishing, 2008) — balancing loops, dancing with systems, and common failure modes or traps of systems.
+
+### Amendments
+
+- **Origin (2026-12-14):** Drafted from an elenctic design dialogue, sculpted with author redlines, and endorsed as exact text establishing the four system capabilities and negative space. Session `e87a008e-76ce-44b6-a85b-9f845ed0823f`.
+- **Anti-drift reframe and references (2026-12-16):** De-Proper-Nouned "Agentic Praxis", replaced the opening with *Why these systems exist* (centering inevitable drift and the dual human/agent audience), and structured `Sources and decision context` (`sfuqua/agentic-praxis#9`). Session `ec160fc2-f635-4e10-a97a-51ae8931aecb`.
