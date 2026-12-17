@@ -1,9 +1,9 @@
 ---
 kind: governance-record
 status: ratified
-last_reviewed: 2026-12-12
-last_updated: 2026-12-14T04:25:54Z
-last_updated_by_session: b599a8d1-87e5-470f-9789-2df41a3603cd
+last_reviewed: 2026-12-16
+last_updated: 2026-12-17T04:55:24Z
+last_updated_by_session: ec160fc2-f635-4e10-a97a-51ae8931aecb
 description: >-
   Recurring problems recognized in agentic projects and the tools reached for
   when meeting them, with what each tool guards and what it can introduce.
@@ -72,57 +72,18 @@ Trade-offs between avatars are deliberately left open and evaluated with each ne
 
 ## Sources and decision context
 
+### References
+
 - [Agentic Praxis](foundation.md): the foundation this catalog belongs to.
 - [Human intent](human-intent.md) and [Operational safety](operational-safety.md): the principles these entries' tools serve.
+- James C. Scott, *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed* (Yale University Press, 1998) — *metis*, legibility, and why walling context off to force emergent behavior can backfire.
+- Louis Claxton (Anthropic), [*The AI-native SDLC playbook*](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) (2026) — convergent practice pairing version-controlled, human-reviewed `intent.md` files with operational instruction files and hook gates.
+- Peter Naur, "Programming as Theory Building," *Microprocessing and Microprogramming* 15(5), 1985 — influence on avatar definitions serving as sticky notes that rebuild the operator's theory.
 
-Each entry names a problem as observed, not the principle reached in response,
-so the catalog does not answer a problem by pointing back at the doctrine.
+### Amendments
 
-The first entry originated in session `389af9a9-3842-4595-afe8-046b3ba9a521`.
-An earlier draft framed the problem as agents rewriting governing intent; the
-operator rejected it as easily solved by hooks, then as circular, and named
-the problem as the blur between agentic prose and endorsed intent, coupled with
-unnoticed slipping of attention. The toolbox is the operator's; the tags and
-the risk line were proposed in session. The operator endorsed this exact text
-in the same session.
-
-The second entry originated in the same session. It began as specialist
-"defender" reviewers for subsystems and was reframed by the operator as
-an attention problem: a dimension sacrificed by an agentic system optimizing
-others, answered by adding an advocate rather than walling context. The
-problem statement, examples, and the diagnosis, deterministic-gate, advocate,
-and lighter-generalist tools are the operator's; the non-execution rationale,
-the risk line, and the left-open trade-offs paragraph were shaped in session. The operator
-endorsed this exact text in the same session.
-
-The advocate's sub-bullets and the second entry's risk line were revised in
-session `e6d94842-53a2-4911-8f30-270ca5bb6ffa`, while designing a reference
-implementation's first avatar, and the operator renamed the advocate an avatar.
-The operator described the avatar as interpreting written intent while representing the
-operator, its verdict as a forecast of the operator's reaction, its definition
-as sticky notes that rebuild the operator's theory, and its bar as fitted to the goal rather than the current
-state. The tap-in mechanism and an overrule clause were cut as implementation
-choices. The operator endorsed this exact text in the same session.
-
-Deliberately left open: how a session interacts with an avatar's verdict,
-including whether it binds; each implementation decides.
-
-### Amendment: localized intent synthesis, endorsement seams, and mirage requirements (2026-12-12)
-
-**What exposed the gap:** Collaborative brownfield work where an agent countered a downstream architectural proposal by citing an upstream specification's asserted invariants, which on inspection lacked recoverable human weight or rationale — exposing how collaborative and brownfield READMEs, specs, and multi-layer plans carry assumed authority even when agent-authored without disclosure. Alongside this, trialing localized folder-level intent (`INTENT.md`) surfaced the need to separate orientation (`README.md`), operational rules (`AGENTS.md`), and folder-scoped governing theory (`INTENT.md`), and to mark explicit endorsement seams when snippets land in mixed-hygiene surfaces.
-
-**What changes and what remains unchanged:** Adds two tools (`Localized INTENT.md synthesis` and `Explicit endorsement seams in unclear-hygiene surfaces`) to *"Agentic prose and endorsed intent blur together"* and adds a third problem shape, *"Downstream work collides with mirage requirements and assumed authority."* Existing problem shapes, tools, risk lines, and `human-intent.md` remain unchanged.
-
-**Consequences:** Accepting makes the portable `INTENT.md` trial, unclear-hygiene attribution seam, and firm-ground intent-specialist pattern part of this cross-project doctrine, giving reference implementations a grounded upstream anchor. Rejecting leaves localized intent and mirage-requirement auditing as unanchored local experiments.
-
-**Evidence:** Operator design dialogue and bound session intent in session `704fa93d-4664-41d9-9f94-fb5412887a19` (2026-12-12). Endorsed as an exact change record and diff in the same session.
-
-### Amendment: Anthropic AI-native SDLC exemplar (2026-12-12)
-
-**What exposed the gap:** Independent convergence in Anthropic's [*The AI-native SDLC playbook*](https://claude.com/resources/articles/the-ai-native-sdlc-playbook) (Louis Claxton, August 21, 2026) validates pairing version-controlled, human-reviewed `intent.md` files with operational instruction files and hook-enforced governance gates.
-
-**What changes and what remains unchanged:** Adds that verified external citation to the `Localized INTENT.md synthesis` bullet. All existing problem shapes, tools, and risk lines remain unchanged.
-
-**Consequences:** Anchors the doctrine's `INTENT.md` pattern in external literature; rejecting leaves the tool unlinked to its industry exemplar.
-
-**Evidence:** Operator direction and live URL verification in session `f7ba3be2-ca79-4379-9ce7-65669ffe6fea` (2026-12-12). Endorsed as an exact change record and diff in the same session.
+- **Origin — first two problem shapes (2026-12-08):** Framed each entry as an observed problem rather than its answering principle, covering *agentic prose blurring with endorsed intent* and *sacrificed quality dimensions* (initially framed as advocates). Session `389af9a9-3842-4595-afe8-046b3ba9a521`.
+- **Avatar refinement (2026-12-11):** Renamed the advocate pattern to *avatar* while designing a first reference-implementation avatar, sharpening its adjudication-only role, sticky-note definition, and goal-fitted bar. Session `e6d94842-53a2-4911-8f30-270ca5bb6ffa`. Deliberately left open: how a session interacts with an avatar's verdict and whether it binds.
+- **Localized intent synthesis, endorsement seams, and mirage requirements (2026-12-12):** Added `Localized INTENT.md synthesis` and `Explicit endorsement seams` to the first shape, and added the third problem shape on mirage requirements and assumed authority. Session `704fa93d-4664-41d9-9f94-fb5412887a19`.
+- **Anthropic AI-native SDLC exemplar (2026-12-12):** Added the verified external citation to Claxton's *The AI-native SDLC playbook* under `Localized INTENT.md synthesis`. Session `f7ba3be2-ca79-4379-9ce7-65669ffe6fea`.
+- **References and concise amendments (2026-12-16):** Structured `Sources and decision context` into references and concise amendments (`sfuqua/agentic-praxis#9`). Session `ec160fc2-f635-4e10-a97a-51ae8931aecb`.

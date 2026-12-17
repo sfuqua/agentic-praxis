@@ -1,35 +1,38 @@
 ---
 kind: governance-record
 status: ratified
-last_reviewed: 2026-12-14
-last_updated: 2026-12-14T07:30:22Z
-last_updated_by_session: e87a008e-76ce-44b6-a85b-9f845ed0823f
+last_reviewed: 2026-12-16
+last_updated: 2026-12-17T04:55:24Z
+last_updated_by_session: ec160fc2-f635-4e10-a97a-51ae8931aecb
 description: >-
-  What adopting Agentic Praxis means at the system level: the capabilities an
-  adopting environment is expected to answer, and the personal workflow choices
-  left in negative space.
+  Necessary interlocking capabilities for a healthy agentic environment —
+  balancing against inevitable drift, grounding maintaining agents, and leaving
+  personal workflow choices in negative space.
 ---
 
 # System Capabilities
 
 ## Governing text
 
-### Adopting the doctrine
+### Why these systems exist
 
-Adopting Agentic Praxis does not mean installing a fixed bundle of hooks or
-ceding execution policy to an external package. The doctrine is simply
-aspirational guidance for system design. `doctrine@praxis` ships as pure
-markdown so any environment can adopt the principles while bringing its own
-enforcement — whether a full local governance backend, repository hooks, branch
+Adopting the framework described in this repository does not mean installing a
+fixed bundle of hooks or ceding execution policy to an external package.
+Enforcement belongs to the environment that adopts these principles — whether
+that takes the form of a local governance backend, repository hooks, branch
 protection and code-owner rules, or opt-in practice plugins.
 
-The goal is not to slow software delivery down. This doctrine favors
-high-throughput engineering, earned through a **system** that nurtures a
-**mindset** of learning, continual self-improvement, and **trust building** —
-so higher throughput emerges from a virtuous loop.
+The starting premise is simple: **drift and misalignment are inevitable on a
+long enough time horizon** — whether that horizon is hours or months. In an
+agentic environment, fast output amplifies that drift unless balancing loops
+are built into the system itself. The goal is high-throughput engineering that
+stays sustainable because feedback loops catch drift before it compounds.
 
-This document describes the system capabilities I assert a project or team
-environment must build to support thriving, sustainable agentic engineering.
+What follows is a set of necessary (though likely not sufficient) interlocking
+capabilities for a healthy agentic environment. Each can be built in a hundred
+different ways. Taken together, they serve two audiences: humans designing or
+tuning an environment, and agents maintaining those systems and their
+subsystems who need grounding to protect against *systemic* drift over time.
 
 ### 1. Intent maintenance and governance
 
@@ -57,7 +60,7 @@ Anchored in [Human Intent](human-intent.md) and [Problem Shapes](problem-shapes.
 ([sfuqua/agentic-praxis#6](https://github.com/sfuqua/agentic-praxis/issues/6)).*
 
 Heavy use of agents makes building the wrong thing, or shipping a half-baked
-thought, easy, fast, and cheap (at first). A Praxis-aligned environment needs
+thought, easy, fast, and cheap (at first). An adopting environment needs
 systems that push accountability for idea and decision quality *upstream* onto
 the operator before work enters implementation (for example, adversarial
 idea-forging loops, dedicated skills or subagents for pressure testing, and ROI
@@ -74,7 +77,7 @@ touches the friction flywheel in [Operational Safety](operational-safety.md).*
 Workflows and tools are deeply personal. Shared systems have real value, but an
 environment that does not empower and encourage individuals to fix their own
 friction creates a systemic risk of feedback that shifts into repeated
-complaining, and learned powerlessness. A Praxis-aligned environment closes the
+complaining, and learned powerlessness. An adopting environment closes the
 loop across four linked capabilities:
 
 - **Operational friction capture:** a lightweight feedback loop for recording
@@ -134,13 +137,14 @@ builds software or decides what they are comfortable putting their name on:
 
 ## Sources and decision context
 
-- [Agentic Praxis](foundation.md): sustainable engineering, negative space, and
-  Systemic Trust.
-- [Human Intent](human-intent.md) and [Operational Safety](operational-safety.md):
-  the existing philosophical pillars anchoring capabilities 1 and 4.
-- [Problem Shapes](problem-shapes.md): practitioner tools addressing recurring
-  failure modes.
+### References
 
-Drafted from an elenctic design dialogue, sculpted with author redlines, and
-endorsed as exact text in session `e87a008e-76ce-44b6-a85b-9f845ed0823f`
-(2026-12-14).
+- [Agentic Praxis](foundation.md): sustainable engineering, negative space, and Systemic Trust.
+- [Human Intent](human-intent.md) and [Operational Safety](operational-safety.md): the existing philosophical pillars anchoring capabilities 1 and 4.
+- [Problem Shapes](problem-shapes.md): practitioner tools addressing recurring failure modes.
+- Donella H. Meadows, *Thinking in Systems: A Primer* (Chelsea Green Publishing, 2008) — balancing loops, dancing with systems, and common failure modes or traps of systems.
+
+### Amendments
+
+- **Origin (2026-12-14):** Drafted from an elenctic design dialogue, sculpted with author redlines, and endorsed as exact text establishing the four system capabilities and negative space. Session `e87a008e-76ce-44b6-a85b-9f845ed0823f`.
+- **Anti-drift reframe and references (2026-12-16):** De-Proper-Nouned "Agentic Praxis", replaced the opening with *Why these systems exist* (centering inevitable drift and the dual human/agent audience), and structured `Sources and decision context` (`sfuqua/agentic-praxis#9`). Session `ec160fc2-f635-4e10-a97a-51ae8931aecb`.

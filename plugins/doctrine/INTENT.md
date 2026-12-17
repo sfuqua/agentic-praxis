@@ -19,8 +19,7 @@ implementation.
 
 Harness-specific mechanics, tool wiring, and subsystem embodiments stay out of
 this folder; they belong in the adopting project or reference implementation
-that instantiates these principles. In any adopting environment, this doctrine
-is offered rather than imposed.
+that instantiates these principles.
 
 Change records appended to doctrine documents are falsifiable receipts: they say
 what changed and where the originating discussion lives, so a change can be
@@ -44,3 +43,5 @@ Change-record status clarified in session
 `b599a8d1-87e5-470f-9789-2df41a3603cd` (2026-12-13).
 Added `System Capabilities` anchor in session
 `e87a008e-76ce-44b6-a85b-9f845ed0823f` (2026-12-14).
+Removed `"offered rather than imposed"` slogan in session
+`ec160fc2-f635-4e10-a97a-51ae8931aecb` (2026-12-16, `sfuqua/agentic-praxis#9`).

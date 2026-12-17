@@ -1,9 +1,9 @@
 ---
 kind: governance-record
 status: ratified
-last_reviewed: 2026-12-13
-last_updated: 2026-12-14T04:25:54Z
-last_updated_by_session: b599a8d1-87e5-470f-9789-2df41a3603cd
+last_reviewed: 2026-12-16
+last_updated: 2026-12-17T04:55:24Z
+last_updated_by_session: ec160fc2-f635-4e10-a97a-51ae8931aecb
 description: >-
   Cross-project agentic engineering doctrine distilled from lived practice:
   sustainable engineering, protected negative space, and human intent as a
@@ -14,15 +14,15 @@ description: >-
 
 ## Governing text
 
-Agentic Praxis is a cross-project engineering doctrine: the practices its author brings to any agentic software project, distilled from lived experience into prose. It is *techne*, craft knowledge in the ancient Greek sense, distilled from *metis*, the practical, experience-bound knowledge that James C. Scott sets against it (*Seeing Like a State*, 1998): the accumulated experiments, false starts, and settled habits that show the doctrine was earned. It represents AI-assisted development as the author understands, models, and teaches it, not a claim to be an exemplar or the best way. The doctrine evolves with their growth and should be revisited when it no longer reflects how they work.
+Agentic Praxis is a cross-project engineering doctrine: the practices its author brings to any agentic software project, distilled from lived experience into prose. It is *techne*, craft knowledge in the ancient Greek sense, distilled from *metis*, the practical, experience-bound knowledge that James C. Scott sets against it (*Seeing Like a State*, 1998): the accumulated experiments, false starts, and settled habits that built the doctrine over time. It evolves with the author and represents AI-assisted development as he understands, models, and teaches it at any given time.
 
 The doctrine serves sustainable engineering and holistic system design, as a counterweight to industry pressure that rewards output such as lines of code or pull-request counts. It protects negative space and slack in the systems it governs. By design, it is lossy: it draws a permeable fence, leaves room for judgment, and names that room where it can rather than attempting to specify everything.
 
-Slack and negative space are part of the craft: judgment shows in what a system leaves out as much as in what it includes, and in the room it keeps for intent not yet known. Holding that ambiguity and designing it into a system remains, for now, a human act. In the author's experience across models from several labs, an LLM can entertain ambiguity and discuss it, but once it moves from discussion to action the canvas must be completely filled: an open question reads as unfinished work, and a deliberate omission reads as a gap. The doctrine holds this as an axiom of lived experience, kept until practice shows otherwise, and designs around it rather than hoping it away.
+Slack and negative space are part of the craft: judgment shows in what a system leaves out as much as in what it includes, and in the room it keeps for intent not yet known. Holding that ambiguity and designing it into a system remains, for now, a human act. In the author's experience across models from several labs, an LLM can entertain ambiguity and discuss it, but once it moves from discussion to action it compulsively fills the canvas, treating open questions as unfinished work and deliberate omission as gaps. The doctrine holds this as an axiom of lived experience, kept until practice shows otherwise, and designs around it rather than hoping it away.
 
 *Related reading (outside the doctrine): the author goes deeper on this philosophy in ["The negative space of good code"](https://medium.com/@sanssariph/the-negative-space-of-good-code-20371b97f28e) — written the old-fashioned way (organic, artisanal, zero agentic prose), if that's appealing.*
 
-In any collaborative or adopting environment, the doctrine is offered, not imposed. First understand the local environment and agree on the problem; then offer a tool from experience — "I've had success with this pattern for this problem; are you open to it, or is there another way?" — and stay open to a different solution.
+In any collaborative or adopting environment, first understand the local environment and agree on the problem; then offer a tool from experience — "I've had success with this pattern for this problem; are you open to it, or is there another way?" — and stay open to a different solution.
 
 ### Systemic Trust
 
@@ -37,34 +37,17 @@ It helps to borrow the classic *principal–agent* frame here, because it is rig
 
 ## Sources and decision context
 
-Distilled from an earlier private ethos record whose original split assumed
-meta-engineering stayed inside one personal workshop; this doctrine is the
-meta-engineering layer meant to travel. It originated inside Technē — the
-author's private agentic development environment, which serves as its first
-reference implementation — in session `389af9a9-3842-4595-afe8-046b3ba9a521` (human turns
-H0–H14, 2026-12-08T18:16Z–19:13Z), a design discussion about specialist
-reviewers that defend a subsystem's intent. Synthesized through blind
-transcript review without parent-supplied interpretation; reconciled to
-operator decisions and endorsed as exact text in the same session.
+### References
 
-Deliberately unresolved here and not to be inferred: any falsifier for the
-doctrine's claims.
+- James C. Scott, *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed* (Yale University Press, 1998) — *metis*, legibility, and how overly rigid codified schemes can fall short of their goals when they override local practical knowledge.
+- Donella H. Meadows, *Thinking in Systems: A Primer* (Chelsea Green Publishing, 2008) — balancing loops, dancing with systems, and common failure modes or traps of systems.
+- Steven Fuqua, ["The negative space of good code"](https://medium.com/@sanssariph/the-negative-space-of-good-code-20371b97f28e) — companion essay on negative space and deliberate omission.
 
-The human intent principle and its change records moved to
-[human-intent.md](human-intent.md) before the doctrine's first merge.
+### Amendments
 
-### Amendment: slack and negative space (2026-12-08)
-
-The foundation asserted that the doctrine protects negative space without saying why. The operator stated it as an axiom of lived experience across models from several labs, first argued in the essay cited above: LLMs can discuss ambiguity but fill it once they act. This session gave a fresh instance: an agent read the README's "deliberately unresolved" marker as pending work and proposed resolving, then deleting, it. The amendment adds one paragraph after the foundation's second; all existing text is unchanged. Rejecting it leaves "protects negative space" asserted but unjustified.
-
-### Amendment: standalone custody and decoupling from Technē (2026-12-13)
-
-Rehoming the doctrine to its own public repository (`agentic-praxis`) exposed an inverted dependency on Technē in the foundation's framing and provenance links. The amendment renames the foundation to Agentic Praxis, removes repository-relative assumptions ("this repository" as Technē, future relocation), and replaces private internal links with plain-text origin provenance while preserving session IDs. Session `3b60567a-2e7b-43cf-949e-17a277282112`.
-
-### Amendment: systemic trust and operational safety (2026-12-13)
-
-Replaces the `Principles` heading with `Systemic Trust` — introducing the principal–agent frame and fanning out to two co-equal pillars: [human intent](human-intent.md) (usefulness and drift-balancing loops) and [operational safety](operational-safety.md) (safe execution under the principal's identity, layered defense with sandboxing as backstop, fail-closed deterministic guardrails, and principal-owned policy). Session `e9631119-e46d-4ee3-8a0e-2eb4c457f954`.
-
-### Amendment: anchoring techne and metis (2026-12-13)
-
-On re-reading, the operator found that the foundation and its frontmatter introduced *techne* and *metis* unanchored, which read as pretentious. They are a useful touchstone, not vocabulary the operator adopts outside of project codenames: *metis* is anchored deliberately in Scott, its only real prior art, and *techne* in the ancient Greek sense, as a touchstone rather than a citation. The amendment rewrites the sentence that introduces both terms and removes them from the frontmatter description; all other text is unchanged. Source: operator turns in session `b599a8d1-87e5-470f-9789-2df41a3603cd`. Endorsed as an exact change record and diff in the same session.
+- **Origin (2026-12-08):** Distilled from an earlier private ethos record inside Technē (the author's private reference implementation) during a design discussion on specialist reviewers; reconciled to operator decisions and endorsed as exact text. Session `389af9a9-3842-4595-afe8-046b3ba9a521`. Deliberately unresolved here: any falsifier for the doctrine's claims.
+- **Slack and negative space (2026-12-08):** Added the negative-space axiom paragraph explaining why LLMs fill deliberate omissions once moving from discussion to action, and relocated the human intent principle to [human-intent.md](human-intent.md) before first merge. Session `389af9a9-3842-4595-afe8-046b3ba9a521`.
+- **Standalone custody and decoupling from Technē (2026-12-13):** Renamed the foundation to Agentic Praxis for public custody in `agentic-praxis`, removing Technē-relative framing and private links while preserving session provenance. Session `3b60567a-2e7b-43cf-949e-17a277282112`.
+- **Systemic trust and operational safety (2026-12-13):** Replaced `Principles` with `Systemic Trust`, introducing the principal–agent frame and fanning out to [human intent](human-intent.md) and [operational safety](operational-safety.md). Session `e9631119-e46d-4ee3-8a0e-2eb4c457f954`.
+- **Anchoring *techne* and *metis* (2026-12-13):** Anchored *metis* explicitly in Scott and *techne* in the ancient Greek craft sense, removing unanchored use from frontmatter. Session `b599a8d1-87e5-470f-9789-2df41a3603cd`.
+- **Review cleanup and references (2026-12-16):** Refined author-evolution and canvas-filling phrasing, removed the `"offered, not imposed"` slogan, and structured `Sources and decision context` into references and concise amendments (`sfuqua/agentic-praxis#9`). Session `ec160fc2-f635-4e10-a97a-51ae8931aecb`.
