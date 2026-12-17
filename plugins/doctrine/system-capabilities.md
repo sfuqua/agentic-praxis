@@ -2,34 +2,37 @@
 kind: governance-record
 status: ratified
 last_reviewed: 2026-12-14
-last_updated: 2026-12-17T02:04:49Z
+last_updated: 2026-12-17T02:32:54Z
 last_updated_by_session: ec160fc2-f635-4e10-a97a-51ae8931aecb
 description: >-
-  What adopting this framework means at the system level: the capabilities an
-  adopting environment is expected to answer, and the personal workflow choices
-  left in negative space.
+  Necessary interlocking capabilities for a healthy agentic environment —
+  balancing against inevitable drift, grounding maintaining agents, and leaving
+  personal workflow choices in negative space.
 ---
 
 # System Capabilities
 
 ## Governing text
 
-### Adopting the doctrine
+### Why these systems exist
 
-Adopting the framework described in this repository does not mean installing a fixed bundle of hooks or
-ceding execution policy to an external package. The doctrine is simply
-aspirational guidance for system design. `doctrine@praxis` ships as pure
-markdown so any environment can adopt the principles while bringing its own
-enforcement — whether a full local governance backend, repository hooks, branch
+Adopting the framework described in this repository does not mean installing a
+fixed bundle of hooks or ceding execution policy to an external package.
+Enforcement belongs to the environment that adopts these principles — whether
+that takes the form of a local governance backend, repository hooks, branch
 protection and code-owner rules, or opt-in practice plugins.
 
-The goal is not to slow software delivery down. This doctrine favors
-high-throughput engineering, earned through a **system** that nurtures a
-**mindset** of learning, continual self-improvement, and **trust building** —
-so higher throughput emerges from a virtuous loop.
+The starting premise is simple: **drift and misalignment are inevitable on a
+long enough time horizon** — whether that horizon is hours or months. In an
+agentic environment, fast output amplifies that drift unless balancing loops
+are built into the system itself. The goal is high-throughput engineering that
+stays sustainable because feedback loops catch drift before it compounds.
 
-This document describes the system capabilities I assert a project or team
-environment must build to support thriving, sustainable agentic engineering.
+What follows is a set of necessary (though likely not sufficient) interlocking
+capabilities for a healthy agentic environment. Each can be built in a hundred
+different ways. Taken together, they serve two audiences: humans designing or
+tuning an environment, and agents maintaining those systems and their
+subsystems who need grounding to protect against *systemic* drift over time.
 
 ### 1. Intent maintenance and governance
 
