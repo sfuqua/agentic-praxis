@@ -1,8 +1,16 @@
 # Agentic Praxis
 
-Cross-project engineering doctrine and portable practice plugins by Steven
-Fuqua — distilled from nine months of building and iterating on a personal
-agentic harness on top of the GitHub Copilot CLI and Claude Code.
+> ***praxis*** *(n.)* — the practical application of an art, science, or skill;
+> or, in this case, what happens when you spend nine months drowning
+> yourself in organizational psychology, systems theory, cybernetics, and
+> urban planning literature as a hobby while also maintaining AI tools.
+
+Underneath the dramatic nouns, this is a set of cross-project engineering
+notes and agentic plugins by Steven Fuqua, distilled from building and
+iterating on a personal agentic harness on top of the GitHub Copilot CLI
+and Claude Code, presented from a systems lens with the aim of cultivating
+sustainable, resilient engineering practices that keep human creativity
+centered and in the driver's seat.
 
 Read the doctrine directly as a field manual, adapt what fits your environment,
 or install `doctrine@praxis` so your harness can pull the relevant records into

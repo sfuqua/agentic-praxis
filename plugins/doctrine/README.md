@@ -1,6 +1,6 @@
 # `doctrine@praxis`
 
-Pure-markdown plugin shipping the canonical **Agentic Praxis** engineering
+Plugin shipping the canonical "agentic praxis" engineering
 doctrine and a progressive-disclosure grounding skill. The folder's own scope
 is governed by [INTENT.md](INTENT.md); the doctrine essays below form its
 intent web.
@@ -17,7 +17,7 @@ intent web.
 - [Problem Shapes (`problem-shapes.md`)](problem-shapes.md) — recurring
   failure modes in agentic projects and the tools reached for when meeting them.
 - [System Capabilities (`system-capabilities.md`)](system-capabilities.md) —
-  the capabilities a Praxis-aligned environment is expected to answer, and the
+  the capabilities an adopting environment is expected to answer, and the
   personal workflow choices left in negative space.
 - [Doctrine skill (`skills/doctrine/SKILL.md`)](skills/doctrine/SKILL.md) —
   entry point that lets an agent harness load individual records on demand.
