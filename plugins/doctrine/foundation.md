@@ -2,8 +2,8 @@
 kind: governance-record
 status: ratified
 last_reviewed: 2026-12-13
-last_updated: 2026-12-14T04:25:54Z
-last_updated_by_session: b599a8d1-87e5-470f-9789-2df41a3603cd
+last_updated: 2026-12-17T02:04:49Z
+last_updated_by_session: ec160fc2-f635-4e10-a97a-51ae8931aecb
 description: >-
   Cross-project agentic engineering doctrine distilled from lived practice:
   sustainable engineering, protected negative space, and human intent as a
@@ -14,15 +14,15 @@ description: >-
 
 ## Governing text
 
-Agentic Praxis is a cross-project engineering doctrine: the practices its author brings to any agentic software project, distilled from lived experience into prose. It is *techne*, craft knowledge in the ancient Greek sense, distilled from *metis*, the practical, experience-bound knowledge that James C. Scott sets against it (*Seeing Like a State*, 1998): the accumulated experiments, false starts, and settled habits that show the doctrine was earned. It represents AI-assisted development as the author understands, models, and teaches it, not a claim to be an exemplar or the best way. The doctrine evolves with their growth and should be revisited when it no longer reflects how they work.
+Agentic Praxis is a cross-project engineering doctrine: the practices its author brings to any agentic software project, distilled from lived experience into prose. It is *techne*, craft knowledge in the ancient Greek sense, distilled from *metis*, the practical, experience-bound knowledge that James C. Scott sets against it (*Seeing Like a State*, 1998): the accumulated experiments, false starts, and settled habits that built the doctrine over time. It evolves with the author and represents AI-assisted development as he understands, models, and teaches it at any given time.
 
 The doctrine serves sustainable engineering and holistic system design, as a counterweight to industry pressure that rewards output such as lines of code or pull-request counts. It protects negative space and slack in the systems it governs. By design, it is lossy: it draws a permeable fence, leaves room for judgment, and names that room where it can rather than attempting to specify everything.
 
-Slack and negative space are part of the craft: judgment shows in what a system leaves out as much as in what it includes, and in the room it keeps for intent not yet known. Holding that ambiguity and designing it into a system remains, for now, a human act. In the author's experience across models from several labs, an LLM can entertain ambiguity and discuss it, but once it moves from discussion to action the canvas must be completely filled: an open question reads as unfinished work, and a deliberate omission reads as a gap. The doctrine holds this as an axiom of lived experience, kept until practice shows otherwise, and designs around it rather than hoping it away.
+Slack and negative space are part of the craft: judgment shows in what a system leaves out as much as in what it includes, and in the room it keeps for intent not yet known. Holding that ambiguity and designing it into a system remains, for now, a human act. In the author's experience across models from several labs, an LLM can entertain ambiguity and discuss it, but once it moves from discussion to action it compulsively fills the canvas, treating open questions as unfinished work and deliberate omission as gaps. The doctrine holds this as an axiom of lived experience, kept until practice shows otherwise, and designs around it rather than hoping it away.
 
 *Related reading (outside the doctrine): the author goes deeper on this philosophy in ["The negative space of good code"](https://medium.com/@sanssariph/the-negative-space-of-good-code-20371b97f28e) — written the old-fashioned way (organic, artisanal, zero agentic prose), if that's appealing.*
 
-In any collaborative or adopting environment, the doctrine is offered, not imposed. First understand the local environment and agree on the problem; then offer a tool from experience — "I've had success with this pattern for this problem; are you open to it, or is there another way?" — and stay open to a different solution.
+In any collaborative or adopting environment, first understand the local environment and agree on the problem; then offer a tool from experience — "I've had success with this pattern for this problem; are you open to it, or is there another way?" — and stay open to a different solution.
 
 ### Systemic Trust
 

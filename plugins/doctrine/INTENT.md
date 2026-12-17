@@ -19,8 +19,7 @@ implementation.
 
 Harness-specific mechanics, tool wiring, and subsystem embodiments stay out of
 this folder; they belong in the adopting project or reference implementation
-that instantiates these principles. In any adopting environment, this doctrine
-is offered rather than imposed.
+that instantiates these principles.
 
 Change records appended to doctrine documents are falsifiable receipts: they say
 what changed and where the originating discussion lives, so a change can be

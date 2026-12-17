@@ -24,8 +24,7 @@ the working project explicitly adopts them.
 Paths are relative to this skill's directory (`skills/doctrine/`):
 
 - **Foundation (`../../foundation.md`):** Sustainable engineering over raw
-  output, protected negative space and slack, the Systemic Trust framing, and
-  the offered-not-imposed stance.
+  output, protected negative space and slack, and the Systemic Trust framing.
 - **Human Intent (`../../human-intent.md`):** Intent as a first-class
   primitive — what intent is, how it changes, accountability, recording
   boundaries, intent vs. plans, and system vs. delegation intent.

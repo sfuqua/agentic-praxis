@@ -2,8 +2,8 @@
 kind: governance-record
 status: ratified
 last_reviewed: 2026-12-13
-last_updated: 2026-12-14T04:25:54Z
-last_updated_by_session: b599a8d1-87e5-470f-9789-2df41a3603cd
+last_updated: 2026-12-17T02:04:49Z
+last_updated_by_session: ec160fc2-f635-4e10-a97a-51ae8931aecb
 description: >-
   Operational safety as a pillar of systemic trust: identity and reputational
   blast radius, layered defense with sandboxing as a backstop, fail-closed
@@ -18,7 +18,7 @@ description: >-
 
 An autonomous, non-deterministic agent running on the principal's machine, network, and identity carries both technical and reputational blast radius. Anything with social visibility — pushing commits, replying to reviews, publishing prose, changing shared state — lands in the principal's name, and the principal owns the fallout.
 
-Planning for harm does not require assuming malice. Drift and accidents are inevitable in a non-deterministic system, and repetitive approval prompts wear down human attention until mistakes slip through. That creates a real tension: prompting too much is itself a systemic risk. Easy outs exist — relying on a sandbox alone, or outsourcing execution judgment to indiscriminate auto-approval or opaque reviewers — but skipping early friction prevents the policy flywheel from ever starting, leaving the system in a failure mode the principal may not even notice. This doctrine embraces early friction as a necessary ignition cost worth paying: it builds a kaizen habit — find the next recurring prompt, improve the policy, and repeat until the wheel turns smoothly. When trust breaks, the break is treated as a **system design failure** — asking what gap in policy, visibility, or verification was missed — rather than blaming the model for misbehaving.
+Planning for harm does not require assuming malice. Drift and accidents are inevitable in a non-deterministic system, and repetitive approval prompts wear down human attention until mistakes slip through. That creates a real tension: prompting too much is itself a systemic risk. Easy outs exist — relying on a sandbox alone, or outsourcing execution judgment to indiscriminate auto-approval or opaque reviewers — but skipping early friction prevents the policy flywheel from ever starting, leaving the system in a failure mode the principal may not even notice. This doctrine embraces early friction as a necessary ignition cost worth paying: it builds a *kaizen* (continuous, incremental improvement) habit — find the next recurring prompt, improve the policy, and repeat until the wheel turns smoothly. When trust breaks, the break is treated as a **system design failure** — asking what gap in policy, visibility, or verification was missed — rather than blaming the model for misbehaving.
 
 ### Layered defense and sandboxing as a backstop
 
